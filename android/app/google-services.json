@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "216552927107",
+    "project_id": "news-75b8d",
+    "storage_bucket": "news-75b8d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216552927107:android:791b27a690bd9a871690b6",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALYJxuqeie7AUEjRB9ANoLYsxVz-YdxUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

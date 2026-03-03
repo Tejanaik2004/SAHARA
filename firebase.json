@@ -1,0 +1,26 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "news-75b8d",
+          "appId": "1:216552927107:android:791b27a690bd9a871690b6",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "news-75b8d",
+          "configurations": {
+            "android": "1:216552927107:android:791b27a690bd9a871690b6",
+            "windows": "1:216552927107:web:cc88610a5df6dd501690b6"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

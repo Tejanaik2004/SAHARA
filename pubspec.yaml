@@ -1,0 +1,102 @@
+name: sahara
+description: "Sahara Mental Health Support App."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.19.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase packages
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.7.0
+  cloud_firestore: ^5.6.12
+  firebase_storage: ^12.3.7   # ✅ for uploading profile images
+
+  # Notifications
+  flutter_local_notifications: ^17.1.0
+  timezone: ^0.9.2
+
+  # Local storage
+  shared_preferences: ^2.2.1
+
+  # UI and utility packages
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  url_launcher: ^6.3.2
+
+  # Graph/chart visualization
+  fl_chart: ^1.0.0
+
+  # Fonts
+  google_fonts: ^6.2.1
+
+  # Image picker
+  image_picker: ^1.1.2   # ✅ for choosing images
+
+  # ✅ Audio player for meditation tracks
+  audioplayers: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.0   # ✅ Splash screen
+  flutter_launcher_icons: ^0.13.1 # ✅ App icon
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/meditation.jpg
+    - assets/track_mood.jpg
+    - assets/onboard41.png
+    - assets/login_image.jpg
+    - assets/5min.jpg
+    - assets/body_scan.png
+    - assets/sleep.jpg
+    - assets/home_frequency.jpg
+    - assets/home_journal.jpg
+    - assets/home_meditation.jpg
+    - assets/home_mood.jpg
+    - assets/todo.jpg
+    - assets/trusted_listeners.jpg
+    - assets/word_scramble.jpg
+    - assets/chilljar.jpg
+    - assets/suggestion.jpg
+    - assets/chatroom.jpg
+    - assets/chillheal.jpeg
+    - assets/freeflow.png
+    - assets/studyroom.jpg
+    - assets/periods_tracker.jpg
+    - assets/default_profile.png   # ✅ fallback profile picture
+    - assets/default_avatar.png
+    - assets/741hz.mp3
+    - assets/852hz.mp3
+    - assets/432hzom.mp3
+    - assets/432hz.mp3
+    - assets/meditation.png
+    - assets/sleep.mp3
+    - assets/bodyscan.mp3
+    - assets/bodyscan.jpg
+    - assets/sleepmeditation.jpg
+    - assets/sahara_logo.png
+
+# ✅ Splash screen config
+flutter_native_splash:
+  color: "#FFFFFF"
+  image: assets/sahara_logo.png
+  android: true
+  ios: false
+
+# ✅ App icon config
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/sahara_logo.png"
+  adaptive_icon_background: "#FFFFFF"
+  adaptive_icon_foreground: "assets/sahara_logo.png"
